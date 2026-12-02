@@ -19,19 +19,17 @@ Student in XI PPLG 3, interested in web and mobile app development.
 - **Tools:** Git, GitHub, VS Code
 
 ## Projects
-|
- \
-|  -**ZoneRun-AppUser:** Android app (Kotlin) for runners. *Frontend, backend, database.*
- \
-|  -**ZoneRun-Admin:** Admin panel (Laravel, Inertia, Vue). *Merged fixes via pull requests:*
-|    - Prevented double approve/reject of claims (row locking)
-|    - Null-safe handling for deleted users
-|    - Admins can't ban or delete other admins
-|    - Deleting a territory rejects its linked claim
- \
-|  -**Void_Runner:** Team game built with JavaScript. *Project manager, frontend, backend.*
- \
-   -**Laravel_XI_PPLG3_1:** Laravel practice project with Blade.
+-**ZoneRun-AppUser:** Android app (Kotlin) for runners. *Frontend, backend, database.*
+
+-**ZoneRun-Admin:** Admin panel (Laravel, Inertia, Vue). *Merged fixes via pull requests:*
+- Prevented double approve/reject of claims (row locking)
+- Null-safe handling for deleted users
+- Admins can't ban or delete other admins
+- Deleting a territory rejects its linked claim
+ 
+**Void_Runner:** Team game built with JavaScript. *Project manager, frontend, backend.*
+
+**Laravel_XI_PPLG3_1:** Laravel practice project with Blade.
 
 ## Team
 - **Void_Runner:** with XI PPLG 3 classmates, including Hamizano Ghafara Valiant

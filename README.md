@@ -20,24 +20,19 @@ Student in XI PPLG 3, interested in web and mobile app development.
 
 ## Projects
 
-### ZoneRun-AppUser
-Android app (Kotlin) for runners.
-My role: FrontEnd, BackEnd, Database Administration
+## Projects
 
-### ZoneRun-Admin
-Admin panel for ZoneRun (Laravel 13, Inertia, Vue 3, Bootstrap 5).
-My contributions, merged through pull requests:
-- Fixed a race condition that let claims be approved or rejected twice, using database row locking inside transactions.
-- Added null-safe handling for deleted users across several admin controllers.
-- Prevented admins from banning or deleting other admins.
-- Made deleting a territory reject its linked claim, with the reason recorded.
+**ZoneRun-AppUser:** Android app (Kotlin) for runners. *Frontend, backend, database.*
 
-### Void_Runner
-Team game project built with JavaScript.
-My role: Project Manager, Frontend, Backend.
+**ZoneRun-Admin:** Admin panel (Laravel, Inertia, Vue). *Merged fixes via pull requests:*
+- Prevented double approve/reject of claims (row locking)
+- Null-safe handling for deleted users
+- Admins can't ban or delete other admins
+- Deleting a territory rejects its linked claim
 
-### Laravel_XI_PPLG3_1
-Laravel practice project using Blade templates.
+**Void_Runner:** Team game built with JavaScript. *Project manager, frontend, backend.*
+
+**Laravel_XI_PPLG3_1:** Laravel practice project with Blade.
 
 ## Team
 - **Void_Runner:** with XI PPLG 3 classmates, including Hamizano Ghafara Valiant

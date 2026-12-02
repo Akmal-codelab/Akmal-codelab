@@ -20,8 +20,6 @@ Student in XI PPLG 3, interested in web and mobile app development.
 
 ## Projects
 
-## Projects
-
 **ZoneRun-AppUser:** Android app (Kotlin) for runners. *Frontend, backend, database.*
 
 **ZoneRun-Admin:** Admin panel (Laravel, Inertia, Vue). *Merged fixes via pull requests:*

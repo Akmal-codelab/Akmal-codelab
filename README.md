@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Akmal 👋
 
-<!--
-**Akmal-codelab/Akmal-codelab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student in XI PPLG 3, interested in web and mobile app development.
 
-Here are some ideas to get you started:
+## Tech Stack
+- **Web:** HTML, CSS, JavaScript, Laravel, Blade
+- **Mobile:** Kotlin (Android)
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### ZoneRun-AppUser
+Android app (Kotlin) for runners.
+My role: FrontEnd
+
+### Void_Runner
+Team game project built with JavaScript.
+My role: Project Manager, Backend
+
+### Laravel_XI_PPLG3_1
+Laravel practice project using Blade templates.
+
+### ZoneRun-Admin
+Admin panel for ZoneRun (Laravel 13, Inertia, Vue 3, Bootstrap 5).
+My contributions, merged through pull requests:
+- Fixed a race condition that let claims be approved or rejected twice, using database row locking inside transactions.
+- Added null-safe handling for deleted users across several admin controllers.
+- Prevented admins from banning or deleting other admins.
+- Made deleting a territory reject its linked claim, with the reason recorded.
+
+## Contact
+- GitHub: [@Akmal-codelab](https://github.com/Akmal-codelab)
